@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "speechplotlib"
+version = "0.1.0.dev0"
+description = "Screen-reader-friendly text descriptions of data science charts, computed from the data."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Sugumar S" }]
+keywords = ["accessibility", "blind", "screen reader", "eda", "data visualization", "statistics", "nvda"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Visualization",
+]
+dependencies = ["numpy>=1.22", "pandas>=1.5", "scipy>=1.9"]
+
+[project.urls]
+Homepage = "https://github.com/SSugumar2/speechplotlib"
+Documentation = "https://github.com/SSugumar2/speechplotlib/tree/main/docs"
+Issues = "https://github.com/SSugumar2/speechplotlib/issues"
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.8"]
+ml = ["scikit-learn>=1.1"]
+dev = ["pytest>=7", "matplotlib>=3.8", "scikit-learn>=1.1", "statsmodels>=0.13"]
+
+[tool.setuptools]
+packages = ["speechplotlib", "speechplotlib.analyzers"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
