@@ -4,21 +4,33 @@ This page takes you from installing speechplotlib to hearing your first chart de
 
 ## 1. Install
 
-speechplotlib needs Python 3.9 or later.
-
-Until the first release on PyPI, install it from the project folder. In a terminal, go to the folder that contains `pyproject.toml`, then make and activate a virtual environment so nothing touches your other projects.
-
-On Windows, in Command Prompt:
+speechplotlib needs Python 3.9 or later. Install it from PyPI:
 
 ```text
+pip install speechplotlib
+```
+
+That is enough for every description. Two optional extras add more:
+
+```text
+pip install "speechplotlib[plot,ml]"
+```
+
+`plot` installs Matplotlib, for `plot=True` drawings. `ml` installs scikit-learn, for fitting k-means in the elbow chart and for the model examples.
+
+### Working with the examples and docs
+
+The example datasets, the demo script and the tests are in the GitHub repository. To use them, clone it and install it with every extra tool, in a virtual environment so nothing touches your other projects. On Windows, in Command Prompt:
+
+```text
+git clone https://github.com/SSugumar2/speechplotlib.git
+cd speechplotlib
 python -m venv .venv
 .venv\Scripts\activate
 pip install -e ".[dev]"
 ```
 
-In PowerShell, the second line is `.venv\Scripts\Activate.ps1`. On macOS or Linux it is `source .venv/bin/activate`.
-
-The `[dev]` part also installs Matplotlib for drawings, scikit-learn for the model charts, and pytest for the tests. For the descriptions alone, `pip install -e .` is enough.
+In PowerShell, the activate line is `.venv\Scripts\Activate.ps1`. On macOS or Linux it is `source .venv/bin/activate`.
 
 Check it works:
 

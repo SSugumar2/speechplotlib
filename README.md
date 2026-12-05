@@ -24,10 +24,14 @@ It works from the data, not from a drawing, so it describes your own DataFrame t
 
 ## Install
 
-Install from GitHub:
+```text
+pip install speechplotlib
+```
+
+For drawings and the model charts as well:
 
 ```text
-pip install git+https://github.com/SSugumar2/speechplotlib.git
+pip install "speechplotlib[plot,ml]"
 ```
 
 To work with the examples, docs and tests, clone the repository and install it with the extra tools:
