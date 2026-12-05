@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "speechplotlib"
-version = "0.1.0.dev0"
+version = "0.1.0"
 description = "Screen-reader-friendly text descriptions of data science charts, computed from the data."
 readme = "README.md"
 requires-python = ">=3.9"

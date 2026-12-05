@@ -15,7 +15,7 @@ from .result import Result
 from .session import session
 from .var import HapticVar, var
 
-__version__ = "0.1.0.dev0"
+__version__ = "0.1.0"
 
 
 def get(name: str):
