@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use speechplotlib in your work, please cite it as below."
+title: "speechplotlib: text descriptions of data science charts for screen reader users"
+type: software
+authors:
+  - name: "Sugumar S"
+    email: "ssugumar2001@gmail.com"
+version: "0.1.0"
+date-released: "2026-12-05"
+license: MIT
+repository-code: "https://github.com/SSugumar2/speechplotlib"
+url: "https://github.com/SSugumar2/speechplotlib"
+abstract: >-
+  speechplotlib describes data science charts in plain text that screen
+  readers read well. It computes each description from the data, covering
+  18 exploratory and model-evaluation charts and a dataset overview, and
+  keeps every number for follow-up questions.
+keywords:
+  - accessibility
+  - screen reader
+  - blind
+  - data science
+  - exploratory data analysis
+  - statistics

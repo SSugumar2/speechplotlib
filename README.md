@@ -112,6 +112,14 @@ The [datasets](datasets) folder has five public datasets as CSV files: penguins,
 
 Run the tests with `python -m pytest`.
 
+## Author
+
+speechplotlib is created and maintained by [Sugumar S](https://github.com/SSugumar2), an AI/ML engineer who uses a screen reader. Contact: ssugumar2001@gmail.com. The idea began in his article [Revolutionizing Data Science: Accessible Visualizations for All](https://www.linkedin.com/pulse/revolutionizing-data-science-accessible-visualization-sugumar-s-dfebc/).
+
+## Citing
+
+If you use speechplotlib in research or teaching, please cite it. GitHub's "Cite this repository" button, on the right of the repository page, gives the citation in APA and BibTeX, from [CITATION.cff](CITATION.cff).
+
 ## Feedback
 
 Report a problem or suggest an improvement at https://github.com/SSugumar2/speechplotlib/issues. If a description reads badly with your screen reader, please include the output and the screen reader you use.

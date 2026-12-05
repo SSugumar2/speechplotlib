@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68", "wheel"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -8,12 +8,12 @@ version = "0.1.0"
 description = "Screen-reader-friendly text descriptions of data science charts, computed from the data."
 readme = "README.md"
 requires-python = ">=3.9"
-license = { text = "MIT" }
-authors = [{ name = "Sugumar S" }]
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Sugumar S", email = "ssugumar2001@gmail.com" }]
 keywords = ["accessibility", "blind", "screen reader", "eda", "data visualization", "statistics", "nvda"]
 classifiers = [
     "Programming Language :: Python :: 3",
-    "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
     "Intended Audience :: Science/Research",
     "Topic :: Scientific/Engineering :: Visualization",

@@ -16,6 +16,9 @@ from .session import session
 from .var import HapticVar, var
 
 __version__ = "0.1.0"
+__author__ = "Sugumar S"
+__email__ = "ssugumar2001@gmail.com"
+__license__ = "MIT"
 
 
 def get(name: str):
